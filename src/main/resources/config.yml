@@ -1,0 +1,22 @@
+combat-duration-seconds: 20
+combat-log-kill: true
+show-action-bar: true
+persist-pvp-state-on-reconnect: false
+messages:
+  prefix: "&8[&cPvP&8] &r"
+  pvp-enabled: "&aPvP enabled."
+  pvp-already-enabled: "&ePvP is already enabled."
+  pvp-disabled: "&cPvP disabled."
+  pvp-already-disabled: "&ePvP is already disabled."
+  cannot-disable-in-combat: "&cIn combat! Wait %seconds%s."
+  hit-disabled-action-bar: "&cPvP Disabled"
+  combat-action-bar: "&cCombat: &e%seconds%s"
+  combat-log-broadcast: "&c%player% logged out during combat!"
+  status-enabled: "&aPvP: ENABLED"
+  status-disabled: "&cPvP: DISABLED"
+  status-combat: "&cCombat: &e%seconds%s"
+  usage: "&eUsage: /pvp <enable|disable|status>"
+  only-players: "&cPlayers only."
+  no-permission: "&cNo permission."
+  reloaded: "&aConfig reloaded."
+  

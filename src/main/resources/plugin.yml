@@ -1,0 +1,17 @@
+name: PvPToggle
+version: '1.0.0'
+main: com.example.pvptoggle.PvPTogglePlugin
+api-version: '26.2'
+description: Toggle PvP per player with combat tagging for Paper 26.2.
+commands:
+  pvp:
+    description: Toggle PvP mode or check your PvP status.
+    usage: /pvp <enable|disable|status|reload>
+    permission: pvptoggle.use
+permissions:
+  pvptoggle.use:
+    description: Allows players to use /pvp enable, disable, and status.
+    default: true
+  pvptoggle.admin:
+    description: Allows reloading the PvPToggle config.
+    default: op
